@@ -92,11 +92,6 @@ finally:
     if conn:
         conn.close()
     print("[INFO] Script finished.")
- 
-
-
-
-
 
  finally:
     if cursor:
@@ -104,6 +99,8 @@ finally:
     if conn:
         conn.close()
     print("[INFO] Script finished.")
+
+
   
 >>> give this code and open this link 
  https://apps.microsoft.com/detail/9nq7512cxl7t?hl=en-GB&gl=IN
